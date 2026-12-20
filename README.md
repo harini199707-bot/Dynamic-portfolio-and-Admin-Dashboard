@@ -34,17 +34,14 @@ The Admin Dashboard allows me to add, edit and delete projects dynamically.
 
 ## How to Run the Project
 
-1. Install Node.js
-2. Open the project folder in VS CODE.
-3. Open the terminal.
-4. Install dependencies:
-     npm install
-5. Start the server:
-     node server.js
-6. Open the portfolio:
-     http://localhost:3000
-7. Open the Admin Dashboard:
-     http://localhost:3000/admin
+**Portfolio Website:**
+https://dynamic-portfolio-and-admin-dashboard-3fow.onrender.com/
+
+**Admin Dashboard:**  
+https://dynamic-portfolio-and-admin-dashboard-3fow.onrender.com/admin
+
+**GitHub Repository:**  
+https://github.com/harini199707-bot/Dynamic-portfolio-and-Admin-Dashboard
 
 ## Project Developed By
 Harini
