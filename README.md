@@ -7,6 +7,8 @@ The Admin Dashboard allows me to add, edit and delete projects dynamically.
 
 ## Features
 - Personal About Me Section
+- Educational background 
+- Knowledge of languages 
 - Skills and Currently Learning Sections
 - Admin Dashboard
 - Contact section with Email and Github link
