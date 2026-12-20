@@ -1,0 +1,109 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    font-family: 'Seggoe UI', Arial, sans-serif;
+    background: #0f172a;
+    color: #e2e8f0;
+    line-height: 1.7;
+}
+
+header {
+    background: linear-gradient(135deg, #1e1b4b, #312e81, #581c87);
+    color: white;
+    text-align: center;
+    padding: 75px 20px;
+}
+
+header h1 {
+    font-size: 42px;
+    margin-bottom: 12px;
+}
+
+header p {
+    font-size: 18px;
+    color: #ddd6fe;
+
+}
+
+nav {
+    background: #1e293b;
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+    color: #c4b5fd;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: 600;
+}
+
+nav a:hover {
+    color: white;
+}
+
+section {
+    background: #1e293b;
+    margin: 30px auto;
+    padding: 35px;
+    width: 90%;
+    max-width: 950px;
+    border-radius: 14px;
+    border: 1px solid #334155;
+}
+
+h2 {
+    color: #c4b5fd;
+    margin-bottom: 20px;
+    font-size: 25px;
+}
+
+ul {
+    padding-left: 25px;
+}
+
+li {
+    margin-bottom: 8px;
+}
+
+#project-list div {
+    background: #334155;
+    padding: 20px;
+    margin: 15px 0;
+    border-radius: 10px;
+    border-left: 4px solid #a78bfa;
+}
+
+#project-list h3 {
+    color: #c4b5fd;
+    margin-bottom: 8px;
+}
+
+footer {
+    background: #1e293b;
+    color: #94a3b8;
+    text-align: center;
+    padding: 25px;
+    margin-top: 40px;
+}
+
+/* Mobile responsiveness */
+@media (max-width: 600px) {
+    header h1 {
+        font-size: 30px;
+    }
+
+    section {
+        width: 94%;
+        padding: 22px;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 5x 8px;
+    }
+}

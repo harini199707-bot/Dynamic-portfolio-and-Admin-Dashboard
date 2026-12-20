@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard</title>
+    <link rel="stylesheet" href="admin.css">
+</head>
+<body>
+
+    <h1>Portfolio Admin Dashboard</h1>
+    <h2>Add New Project</h2>
+    <form id="projectForm">
+        
+        <input type="text" id="title" placeholder="Enter Project Title" required>
+
+        <textarea id="description" placeholder="Enter Project Description" required></textarea>
+
+        <button type="submit">Add Project</button>
+    </form>
+
+    <h2>ManageExisting Projects</h2>
+
+    <div id="adminProjects"></div>
+
+    <script src="admin.js"></script>
+
+</body>
+</html>
